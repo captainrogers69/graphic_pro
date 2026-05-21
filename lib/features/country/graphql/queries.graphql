@@ -1,0 +1,37 @@
+query GetCountry($code: ID!) {
+  country(code: $code) {
+    code
+    name
+    emoji
+    capital
+    currency
+  }
+}
+
+query GetCountries {
+  countries {
+    code
+    name
+    emoji
+    capital
+  }
+}
+
+query GetContinent($code: ID!) {
+  continent(code: $code) {
+    code
+    name
+    countries {
+      code
+      name
+      emoji
+    }
+  }
+}
+
+query GetContinents {
+  continents {
+    code
+    name
+  }
+}

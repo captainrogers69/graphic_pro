@@ -1,0 +1,98 @@
+type Query {
+  country(code: ID!): Country
+  countries: [Country!]!
+  continent(code: ID!): Continent
+  continents: [Continent!]!
+  language(code: ID!): Language
+  GetUserProfile: UserProfilePayload!
+}
+
+type UserProfilePayload {
+  message: String!
+  status: String!
+  data: UserProfile!
+}
+
+type UserProfile {
+  access_token: String!
+  active_role: String!
+  already_exists: Boolean!
+  dob: String!
+  email: String!
+  first_name: String!
+  gender: String!
+  has_participated_survey: Boolean!
+  id: ID!
+  is_business: Boolean!
+  is_business_profile_verified: Boolean!
+  is_email_verified: Boolean!
+  is_mobile_verified: Boolean!
+  is_profile_created: Boolean!
+  is_talent: Boolean!
+  is_talent_verified: Boolean!
+  last_name: String!
+  participation_status: String!
+  phone_number: String!
+  profile_picture_url: String!
+  profile_username: String!
+  refresh_token: String!
+  secondary_roles: [String!]!
+  terms_conditions: Boolean!
+  user_role: String!
+}
+
+type Country {
+  code: ID!
+  name: String!
+  emoji: String!
+  capital: String
+  currency: String
+  continent: Continent
+}
+
+type Continent {
+  code: ID!
+  name: String!
+  countries: [Country!]!
+}
+
+type Language {
+  code: ID!
+  name: String!
+  native: String!
+}
+
+type Mutation {
+  talentSearch(createTalentSearchInput: CreateTalentSearchInput!): TalentSearchPayload!
+}
+
+input CreateTalentSearchInput {
+  query: String!
+}
+
+type TalentSearchPayload {
+  message: String!
+  status: String!
+  data: [Talent!]!
+}
+
+type Talent {
+  connection_status: String!
+  conversation_id: String!
+  distance_km: Float!
+  first_name: String!
+  id: ID!
+  is_connected: Boolean!
+  is_open_to_connect: Boolean!
+  is_premium: Boolean!
+  last_name: String!
+  preference: String!
+  primary_skills: [String!]!
+  profile_picture: String!
+  profile_username: String!
+  request_id: String!
+  total_likes: Int!
+  total_profile_views: Int!
+  total_reviews: Int!
+  user_id: ID!
+}

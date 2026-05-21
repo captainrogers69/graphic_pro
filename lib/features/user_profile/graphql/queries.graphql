@@ -1,0 +1,33 @@
+query GetUserProfile {
+  GetUserProfile {
+    message
+    status
+    data {
+      access_token
+      active_role
+      already_exists
+      dob
+      email
+      first_name
+      gender
+      has_participated_survey
+      id
+      is_business
+      is_business_profile_verified
+      is_email_verified
+      is_mobile_verified
+      is_profile_created
+      is_talent
+      is_talent_verified
+      last_name
+      participation_status
+      phone_number
+      profile_picture_url
+      profile_username
+      refresh_token
+      secondary_roles
+      terms_conditions
+      user_role
+    }
+  }
+}

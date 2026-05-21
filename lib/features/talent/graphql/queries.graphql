@@ -1,0 +1,26 @@
+mutation TalentSearch($query: String!) {
+  talentSearch(createTalentSearchInput: { query: $query }) {
+    message
+    status
+    data {
+      connection_status
+      conversation_id
+      distance_km
+      first_name
+      id
+      is_connected
+      is_open_to_connect
+      is_premium
+      last_name
+      preference
+      primary_skills
+      profile_picture
+      profile_username
+      request_id
+      total_likes
+      total_profile_views
+      total_reviews
+      user_id
+    }
+  }
+}

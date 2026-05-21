@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"class\\\\|extension\\\\|Variables\\\\$\\\\|Mutation\\\\$\\\\|Options\\\\$\\\\|mutate\\\\$\" /Users/macair/Development/graphql_pro/lib/features/talent/graphql/queries.graphql.dart)"
+    ]
+  }
+}
